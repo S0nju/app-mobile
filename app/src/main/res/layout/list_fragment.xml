@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".ListFragment">
+
+    <SearchView
+        android:layout_width="290dp"
+        android:layout_height="30dp"
+        android:id="@+id/game_search_view"
+        android:queryHint="@string/queryHintSV"
+        app:layout_constraintStart_toStartOf="@id/games_recycler_view"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="-18dp"
+        android:iconifiedByDefault="false"
+        android:focusable="false" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:id="@+id/title_box"
+        android:text="@string/sort_title"
+        android:textStyle="italic"
+        android:textColor="@color/dark_grey"
+        android:textSize="18sp"
+        android:layout_marginEnd="7dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/game_search_view" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:id="@+id/favorite_box"
+        android:text="@string/sort_favorites"
+        android:textStyle="italic"
+        android:textColor="@color/dark_grey"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="@id/title_box"
+        app:layout_constraintTop_toBottomOf="@id/title_box" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/games_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/a_game_layout"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="65dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

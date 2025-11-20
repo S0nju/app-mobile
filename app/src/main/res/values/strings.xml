@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name" translatable="false">Game List</string>
+
+    <string name="ic_pc_url" translatable="false">https://img.icons8.com/color/512/steam.png</string>
+    <string name="ic_xbox_series_url" translatable="false">https://img.icons8.com/color/512/xbox-series-x.png</string>
+    <string name="ic_xbox_one_url" translatable="false">https://img.icons8.com/color/512/xbox-one-x.png</string>
+    <string name="ic_ps4_url" translatable="false">https://img.icons8.com/color/512/playstation-4.png</string>
+    <string name="ic_ps5_url" translatable="false">https://img.icons8.com/fluency/512/playstation-5.png</string>
+    <string name="ic_switch_url" translatable="false">https://img.icons8.com/color/512/nintendo-switch-handheld.png</string>
+
+    <string-array name="consoles_urls">
+        <item>@string/ic_pc_url</item>
+        <item>@string/ic_xbox_series_url</item>
+        <item>@string/ic_xbox_one_url</item>
+        <item>@string/ic_ps4_url</item>
+        <item>@string/ic_ps5_url</item>
+        <item>@string/ic_switch_url</item>
+    </string-array>
+
+    <string name="gameId" translatable="false">ID</string>
+    <string name="detailGameTitle" translatable="false">Titre</string>
+    <string name="detailGameDate"><b>Date de sortie :</b> %s</string>
+    <string name="gameImage" translatable="false">Image</string>
+    <string name="detailGameGenre"><b>Genre :</b> %s</string>
+    <string name="detailGameDev"><b>Développeur :</b> %s</string>
+    <string name="detailGameEditor"><b>Éditeur :</b> %s</string>
+    <string name="detailGameDescription"><b>Description :</b>  %s</string>
+    <string name="gameConsole" translatable="false">Console</string>
+
+    <string name="queryHintSV">Chercher parmi %s jeux…</string>
+    <string name="favorite_icon" translatable="false">ic_favorite</string>
+    <!-- Theme setting -->
+    <string name="apparence">Apparence</string>
+    <string name="light_theme">Afficher avec le thème clair</string>
+    <string name="dark_theme">Afficher avec le thème sombre</string>
+    <!-- Sort setting -->
+    <string name="sort_title">Trier par titre</string>
+    <string name="sort_favorites">Trier par favoris</string>
+    <!-- Navigation -->
+    <string name="prevButton" translatable="false"><![CDATA[<]]></string>
+    <string name="nextButton" translatable="false"><![CDATA[>]]></string>
+    <string name="home_button" translatable="false">Home</string>
+    <string name="language">Changer la langue</string>
+    <string name="francais">Français</string>
+    <string name="anglais">Anglais</string>
+</resources>

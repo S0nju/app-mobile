@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="detailGameDate"><b>Release date :</b> %s</string>
+    <string name="detailGameGenre"><b>Type :</b> %s</string>
+    <string name="detailGameDev"><b>Developer :</b> %s</string>
+    <string name="detailGameEditor"><b>Editor :</b> %s</string>
+    <string name="detailGameDescription"><b>Description :</b>  %s</string>
+    <string name="queryHintSV">Search through %s games…</string>
+    <string name="apparence">Appearance</string>
+    <string name="light_theme">Display with light theme</string>
+    <string name="dark_theme">Display with dark theme</string>
+    <string name="sort_title">Sort by title</string>
+    <string name="sort_favorites">Sort by favourites</string>
+    <string name="language">Change language</string>
+    <string name="francais">French</string>
+    <string name="anglais">English</string>
+</resources>
